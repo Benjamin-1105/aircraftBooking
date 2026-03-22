@@ -1,0 +1,16 @@
+flightNo,aircraftType,departTime,arriveTime,departCityCode,departPortName,departPortCode,departTerminal,arriveCityCode,arrivePortName,arrivePortCode,arriveTerminal,departDate,onTimeRate,price,airlineCompanyName,airlineCode,stopCityName,1,2,3,4,5,6,7
+CA1369,JET,07:10,11:15,BJS,首都国际机场,PEK,T3,SYX,凤凰国际机场,SYX,T2,2026-04-16,97%,560.0,中国国航,CA,,True,False,True,True,True,True,False
+ZH1369,JET,07:10,11:15,BJS,首都国际机场,PEK,T3,SYX,凤凰国际机场,SYX,T2,2026-03-24,97%,,深圳航空,ZH,,True,False,True,True,True,True,False
+3U2505,321,07:15,11:25,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-23,97%,,四川航空,3U,,True,True,True,True,True,True,True
+CZ4304,321,07:15,11:25,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-23,97%,,南方航空,CZ,,True,True,True,True,True,True,True
+G59121,321,07:15,11:25,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-23,97%,,华夏航空,G5,,True,True,True,True,True,True,True
+GJ3911,321,07:15,11:25,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-23,97%,,长龙航空,GJ,,True,True,True,True,True,True,True
+HO7168,321,07:15,11:25,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-23,97%,,吉祥航空,HO,,True,True,True,True,True,True,True
+MF8393,321,07:15,11:25,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-31,97%,400.0,厦门航空,MF,,True,True,True,True,True,True,True
+MU4690,321,07:15,11:25,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-23,97%,,东方航空,MU,,True,True,True,True,True,True,True
+NS8393,321,07:15,11:25,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-26,97%,399.0,河北航空,NS,,True,True,True,True,True,True,True
+KN5895,73V,15:30,19:40,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-23,-,,中国联合航空,KN,,True,True,False,True,False,True,False
+MU8209,73V,15:30,19:40,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-23,93%,,东方航空,MU,,True,True,False,True,False,True,False
+3U1782,32J,19:20,23:35,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-23,100%,,四川航空,3U,,False,True,True,False,True,False,True
+CZ6716,32J,19:20,23:35,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-28,100%,400.0,南方航空,CZ,,False,True,True,False,True,False,True
+MF1254,32J,19:20,23:35,BJS,大兴国际机场,PKX,,SYX,凤凰国际机场,SYX,T1,2026-03-23,100%,,厦门航空,MF,,False,True,True,False,True,False,True
